@@ -1,0 +1,8 @@
+[server]
+# Disable the file watcher — prevents the torch.classes introspection crash.
+# Hot-reload is disabled; restart Streamlit manually after code changes.
+fileWatcherType = "none"
+
+[logger]
+# Reduce Streamlit's own log noise
+level = "error"

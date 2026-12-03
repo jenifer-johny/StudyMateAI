@@ -1,0 +1,39 @@
+# ── Core framework ────────────────────────────────────────────────────────────
+streamlit>=1.35.0
+
+# ── LangChain ─────────────────────────────────────────────────────────────────
+langchain>=0.2.0
+langchain-community>=0.2.0
+langchain-text-splitters>=0.2.0
+langchain-huggingface>=0.1.0
+langchain-core>=0.2.0
+
+# ── Hugging Face ──────────────────────────────────────────────────────────────
+transformers>=4.40.0
+sentence-transformers>=2.7.0
+huggingface-hub>=0.23.0
+accelerate>=0.30.0
+tokenizers>=0.19.0
+
+# ── Vector store ──────────────────────────────────────────────────────────────
+faiss-cpu>=1.8.0          # use faiss-gpu if you have CUDA
+
+# ── PDF parsing ───────────────────────────────────────────────────────────────
+pymupdf>=1.24.0           # PyMuPDF (preferred)
+pypdf>=4.0.0              # fallback PDF reader
+
+# ── Torch (CPU build — replace with GPU build URL if needed) ──────────────────
+torch>=2.2.0
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+numpy>=1.26.0
+tqdm>=4.66.0
+python-dotenv>=1.0.0      # loads .env files
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+pytest>=8.0.0
+pytest-mock>=3.12.0
+
+# ── Optional: Ollama integration ──────────────────────────────────────────────
+# Already covered by langchain-community. Run: ollama pull mistral
+# See .env.example to enable.
